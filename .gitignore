@@ -1,0 +1,15 @@
+# Node dependencies
+/node_modules
+
+# Environment Variables
+.env
+.env.*
+
+# Knex/DB files (optional, but ensures only migrations are tracked)
+*.sqlite
+knex.log
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
